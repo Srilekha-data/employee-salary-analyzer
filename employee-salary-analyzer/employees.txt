@@ -1,0 +1,6 @@
+John,IT,7000
+Sarah,HR,5000
+Mike,IT,8000
+Emma,Finance,9000
+Chris,HR,4500
+David,Finance,7500
